@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bellas Artes Academia — Hub de Propuestas & Clase Arcade 32-Bits</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="assets/motion_fx.js"></script>
+  <style>
+    :root { --accent: #FACC15; }
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background: #07080E;
+      color: #F8FAFC;
+    }
+    .font-display { font-family: 'Anton', Impact, sans-serif; letter-spacing: 0.02em; }
+    .font-mono-tech { font-family: 'JetBrains Mono', monospace; }
+
+    .hub-orb {
+      position: fixed;
+      border-radius: 9999px;
+      pointer-events: none;
+      filter: blur(110px);
+      will-change: transform;
+      z-index: 0;
+    }
+    .hub-card {
+      background: rgba(18, 20, 30, 0.86);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.11);
+      transition: transform 0.34s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.28s ease, box-shadow 0.34s ease;
+      will-change: transform;
+      --fx-spot-color: rgba(255, 255, 255, 0.16);
+    }
+    .hub-card:hover {
+      box-shadow: 0 28px 64px rgba(0, 0, 0, 0.6);
+    }
+    .hub-sprite-float {
+      transition: transform 0.38s cubic-bezier(0.32, 1.25, 0.36, 1), filter 0.3s ease;
+    }
+    .hub-card:hover .hub-sprite-float {
+      transform: translateY(-8px) scale(1.06);
+      filter: drop-shadow(0 18px 28px rgba(250, 204, 21, 0.45));
+    }
+  </style>
+</head>
+<body class="min-h-screen relative overflow-x-hidden">
+  <!-- Living Parallax Ambient Orbs -->
+  <div class="hub-orb -top-32 -right-24 w-[460px] h-[460px] bg-indigo-600/30"></div>
+  <div class="hub-orb -bottom-32 -left-24 w-[460px] h-[460px] bg-red-600/25"></div>
+  <div class="hub-orb top-1/2 left-1/2 -translate-x-1/2 w-[360px] h-[360px] bg-amber-500/10"></div>
+
+  <main id="hubMain" class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 py-10 sm:py-14 space-y-10">
+    <!-- Header -->
+    <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 border-b border-white/10 pb-8">
+      <div class="space-y-3 max-w-3xl">
+        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-mono-tech uppercase bg-white/10 text-zinc-200 border border-white/15">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          Bellas Artes Academia · Ecosistema Interactivo
+        </span>
+        <h1 class="font-display text-4xl sm:text-6xl uppercase leading-[0.95]">
+          ELIGE O COMPARA AMBAS PLATAFORMAS + <span class="bg-gradient-to-r from-amber-300 via-yellow-400 to-orange-400 bg-clip-text text-transparent">CLASE ARCADE 32-BITS</span>
+        </h1>
+        <p class="text-sm sm:text-base text-zinc-400 leading-relaxed">
+          Ambas propuestas integran entrenamiento real de freestyle (analizador de sílabas métricas, sinalefas y rimas, metrónomo 4/4, 5 modos de estímulo, grabadora de voz en vivo), el apartado histórico del Palacio de Bellas Artes y la Clase Magistral en Video HTML de 32 bits con el Profesor Merengues.
+        </p>
+      </div>
+      <div class="text-xs font-mono-tech text-zinc-300 bg-white/5 border border-white/10 rounded-2xl p-4 shrink-0 space-y-1 backdrop-blur-md">
+        <div>📱 Optimizado para Teléfono (390px)</div>
+        <div>📟 Optimizado para Tablet (768px)</div>
+        <div>💻 Optimizado para Laptop (1440px+)</div>
+      </div>
+    </div>
+
+    <!-- 3 Main Launch Cards -->
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <!-- Option 3: Bento -->
+      <a href="bellas_artes_academia_opci_n_3_bento_modular_dock.html" class="hub-card group rounded-3xl overflow-hidden hover:border-red-500 flex flex-col justify-between shadow-2xl">
+        <div>
+          <div class="relative h-56 overflow-hidden bg-zinc-950">
+            <img src="Gemini_Generated_Image_6oh06u6oh06u6oh0 (1).jpg" alt="Opción 3 Bento Modular" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+            <div class="absolute top-3 left-3 px-3 py-1 rounded-full bg-red-600 text-white text-[11px] font-mono-tech font-bold shadow-lg">OPCIÓN 3 · BENTO & DOCK</div>
+          </div>
+          <div class="p-6 space-y-2.5">
+            <h2 class="font-display text-3xl uppercase text-white">Bento Modular + Dock Flotante</h2>
+            <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed">
+              Alto contraste editorial estilo Nike + ElevenLabs, Beat Pad con pantalla carmesí, Cypher Live vertical, tarjeta Tutor, Reto Diario con validador de rimas, Historia de Bellas Artes y Dock deslizante.
+            </p>
+          </div>
+        </div>
+        <div class="px-6 pb-6">
+          <span class="fx-shimmer w-full py-3 rounded-xl bg-red-600 group-hover:bg-red-500 text-white font-bold text-sm flex items-center justify-center gap-2 transition shadow-lg shadow-red-600/25">
+            Abrir Plataforma Opción 3 →
+          </span>
+        </div>
+      </a>
+
+      <!-- Option 5: Spatial Glass -->
+      <a href="bellas_artes_academia_opci_n_5_spatial_glass_aura_ac_stica.html" class="hub-card group rounded-3xl overflow-hidden hover:border-indigo-400 flex flex-col justify-between shadow-2xl">
+        <div>
+          <div class="relative h-56 overflow-hidden bg-zinc-950">
+            <img src="Gemini_Generated_Image_6oh06u6oh06u6oh0.jpg" alt="Opción 5 Spatial Glass" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+            <div class="absolute top-3 left-3 px-3 py-1 rounded-full bg-indigo-600 text-white text-[11px] font-mono-tech font-bold shadow-lg">OPCIÓN 5 · SPATIAL GLASS</div>
+          </div>
+          <div class="p-6 space-y-2.5">
+            <h2 class="font-display text-3xl uppercase text-white">Spatial Glass & Aura Acústica</h2>
+            <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed">
+              Esferas 3D con paralaje y malla acústica en movimiento, control segmentado deslizante, carrusel glassmórfico 3D, gimnasio completo de métrica/estímulos, Historia y reproductor obsidiana fijo.
+            </p>
+          </div>
+        </div>
+        <div class="px-6 pb-6">
+          <span class="fx-shimmer w-full py-3 rounded-xl bg-gradient-to-r from-indigo-600 to-purple-600 group-hover:brightness-110 text-white font-bold text-sm flex items-center justify-center gap-2 transition shadow-lg shadow-indigo-600/25">
+            Abrir Plataforma Opción 5 →
+          </span>
+        </div>
+      </a>
+
+      <!-- 32-Bit Arcade Video Lesson -->
+      <a href="clase_magistral_arcade_32bit.html" class="hub-card group rounded-3xl overflow-hidden hover:border-amber-400 flex flex-col justify-between shadow-2xl">
+        <div>
+          <div class="relative h-56 overflow-hidden bg-slate-950 flex items-end justify-center">
+            <img src="assets/arcade/stage_bellas_artes_32bit.jpg" alt="Escenario Bellas Artes 32-Bit" class="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:scale-105 transition duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-transparent to-transparent"></div>
+            <img src="assets/arcade/prof_look1_f0.png" alt="Profesor Merengues 32-Bit" class="hub-sprite-float relative z-10 h-48 object-contain drop-shadow-[0_12px_22px_rgba(0,0,0,0.9)]" style="image-rendering: pixelated;" />
+            <div class="absolute top-3 left-3 z-20 px-3 py-1 rounded-full bg-amber-400 text-slate-950 text-[11px] font-mono-tech font-bold shadow-lg">VIDEO HTML · 32-BIT ARCADE</div>
+          </div>
+          <div class="p-6 space-y-2.5">
+            <h2 class="font-display text-3xl uppercase text-white">Clase Magistral 32-Bits + TTS</h2>
+            <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed">
+              7 Stages interactivos frente a Bellas Artes en 32 bits con 4 looks del Profesor Merengues, sincronización labial, Voz IA Mexicana integrada + Gemini TTS y exportador de video 16:9 / 9:16.
+            </p>
+          </div>
+        </div>
+        <div class="px-6 pb-6">
+          <span class="fx-shimmer w-full py-3 rounded-xl bg-amber-400 group-hover:bg-amber-300 text-slate-950 font-bold text-sm flex items-center justify-center gap-2 transition shadow-lg shadow-amber-400/20">
+            Reproducir Clase 32-Bit →
+          </span>
+        </div>
+      </a>
+    </div>
+  </main>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.MotionFX) {
+        window.MotionFX.attachCardFX('.hub-card', { tilt: 4.5, lift: -6, scale: 1.01 });
+        window.MotionFX.attachParallaxSpheres('.hub-orb');
+        window.MotionFX.staggerReveal(document.getElementById('hubMain'), '.hub-card');
+      }
+    });
+  </script>
+</body>
+</html>
